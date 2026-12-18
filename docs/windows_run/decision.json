@@ -1,0 +1,15 @@
+{
+  "selected_model": "TF-IDF",
+  "selection_rule": "highest validation pair F1",
+  "thresholds": {
+    "BoW": 0.1006179228425026,
+    "TF-IDF": 0.06753820925951004,
+    "CBOW": -0.2356330156326294,
+    "Skip-gram": 0.6605372428894043,
+    "RNN": 0.41727662086486816,
+    "LSTM": 0.3576718270778656,
+    "GRU": 0.45372259616851807
+  },
+  "shortlist": 30,
+  "note": "Scores are not calibrated probabilities. Nonduplicates are sampled assumed negatives."
+}

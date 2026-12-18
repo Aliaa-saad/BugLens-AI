@@ -1,0 +1,11 @@
+{
+  "source": "https://raw.githubusercontent.com/logpai/bughub/a8ebc1ebaa7dda706160e8b62a12ced29948769c/Thunderbird/",
+  "source_revision": "a8ebc1ebaa7dda706160e8b62a12ced29948769c",
+  "total": 32551,
+  "train": 22134,
+  "validation": 3906,
+  "test": 6511,
+  "train_query_ids_disjoint": true,
+  "training_empty_texts": 0,
+  "training_token_count": 3410381
+}

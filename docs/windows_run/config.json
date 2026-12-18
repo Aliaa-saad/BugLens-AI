@@ -1,0 +1,24 @@
+{
+  "mode": "full",
+  "settings": {
+    "seed": 42,
+    "validation_fraction": 0.15,
+    "max_features": 30000,
+    "embedding_size": 64,
+    "embedding_epochs": 5,
+    "max_vocab": 16000,
+    "max_length": 120,
+    "report_limit": 59,
+    "title_limit": 24,
+    "hidden_size": 32,
+    "batch_size": 128,
+    "epochs": 3,
+    "learning_rate": 0.001,
+    "train_queries": 4000,
+    "val_queries": 800,
+    "test_queries": 1200,
+    "ranking_queries": 300,
+    "shortlist": 30,
+    "threads": 4
+  }
+}
